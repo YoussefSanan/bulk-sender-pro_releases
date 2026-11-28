@@ -1,1 +1,1 @@
-# bulk-sender-pro_releases
+# bulk-sender-pro-releases
